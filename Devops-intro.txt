@@ -1,0 +1,44 @@
+DEVOPS ENGINEER
+
+A DevOps Engineer is a professional who works at the intersection of
+software development (Dev) and IT operations (Ops).
+
+Responsibilities of a DevOps Engineer:
+- Automating software build, testing, and deployment
+- Managing CI/CD pipelines
+- Monitoring system performance
+- Ensuring fast and reliable software delivery
+- Improving collaboration between development and operations teams
+
+
+WHAT IS GIT?
+
+Git is a distributed version control system used to track changes
+in source code during software development.
+
+It allows multiple developers to work on the same project without
+conflicts and helps manage different versions of code efficiently.
+
+
+USES OF GIT:
+- Track code changes
+- Collaborate with multiple developers
+- Maintain version history
+- Roll back to previous versions
+- Create and manage branches
+- Merge code safely
+
+
+PROBLEM GIT SOLVED:
+
+Before Git, developers faced issues such as:
+- Code overwriting by multiple developers
+- No proper version history
+- Difficult rollback to older code
+- Poor collaboration in teams
+
+Git solved these problems by:
+- Providing distributed version control
+- Allowing branching and merging
+- Keeping complete history of changes
+- Enabling safe collaboration across teams
