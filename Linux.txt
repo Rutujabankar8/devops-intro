@@ -1,0 +1,66 @@
+What is Linux?
+
+1)Linux is an operating system, just like Windows.
+
+2)It runs computers, servers, mobiles, and cloud systems
+
+3)Created by Linus Torvalds
+
+4)Mostly free and open-source
+
+5)Used a lot on servers and cloud
+
+6)Examples: Ubuntu, CentOS, Red Hat, Debian
+
+
+Why do we use Linux in DevOps?
+
+1)Most servers run Linux
+2)Fast and stable
+3)Works very well with automation tools
+4)Easy to control using commands (CLI)
+5)Used by Docker, Kubernetes, Jenkins, AWS, Azure
+
+Difference between Linux and Windows (Easy Table)
+
+Linux = Servers & DevOps
+Windows = Personal use
+
+| Feature     | Linux       | Windows       |
+| ----------- | ----------- | ------------- |
+| Cost        | Free        | Paid          |
+| Source Code | Open-source | Closed-source |
+| Speed       | Fast        | Slower        |
+| Security    | Very secure | Less secure   |
+| Servers     | Mostly used | Rarely used   |
+| DevOps      | Preferred   | Not preferred |
+
+
+
+Difference between Server (CLI) and Desktop (GUI)
+
+| Feature     | Linux       | Windows       |
+| ----------- | ----------- | ------------- |
+| Cost        | Free        | Paid          |
+| Source Code | Open-source | Closed        |
+| Security    | High        | Medium        |
+| Speed       | Fast        | Slower        |
+| Servers     | Mostly used | Rarely used   |
+| DevOps      | Preferred   | Not preferred |
+
+
+Basic Linux Commands
+
+
+| Command  | One-Line Use           |
+| -------- | ---------------------- |
+| `pwd`    | Show current directory |
+| `ls`     | List files             |
+| `cd`     | Change directory       |
+| `mkdir`  | Create folder          |
+| `touch`  | Create file            |
+| `rm`     | Delete file            |
+| `cp`     | Copy file              |
+| `mv`     | Move or rename file    |
+| `cat`    | Show file content      |
+| `whoami` | Show current user      |
