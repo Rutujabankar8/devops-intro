@@ -1,0 +1,32 @@
+AWS EC2 – DevOps Practice
+
+-------------------------
+GIT COMMANDS
+-------------------------
+git clone
+git status
+git add .
+git commit -m "message"
+git push
+git pull
+
+-------------------------
+LINUX COMMANDS
+-------------------------
+pwd
+ls
+cd
+mkdir
+touch
+nano
+rm
+rm -r
+
+-------------------------
+NGINX COMMANDS
+-------------------------
+sudo apt update
+sudo apt install nginx
+sudo systemctl start nginx
+sudo systemctl status nginx
+sudo nginx -t
